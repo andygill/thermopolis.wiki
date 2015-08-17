@@ -1,8 +1,8 @@
 
 
-Page              | Purpose
-------------------|-----------
-/                 | public welcome
-/home             | Home page, summarizing all activity
-/home/eecs776     | Class home pages, specific to that class
-/home/eecs776/hw2 | Homework 2 for EECS 776.
+Page              | Status Purpose
+------------------|----------------|----------------------
+/                 | unauth or HTTP | public welcome
+/                 | auth and HTTPS |  Home page, summarizing all activity
+/eecs776          | auth and HTTPS | Class home pages, specific to that class
+/eecs776/hw2      | auth and HTTPS | Homework 2 for EECS 776.
