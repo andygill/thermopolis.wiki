@@ -14,3 +14,9 @@ Nested Structures
    - pageConfig :: Config
    - pagePath   :: Text
    
+New model for things
+
+ * Model
+ * View
+ * Controller
+
